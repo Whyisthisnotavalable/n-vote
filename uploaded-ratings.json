@@ -75,9 +75,9 @@
     "description": "Just a sample",
     "size": 38457,
     "uploaded": 1795300822179,
-    "average": 7,
-    "count": 1,
-    "tier": null
+    "average": 6,
+    "count": 2,
+    "tier": "S"
   },
   "-P5brUs6VeXOMQ2wOBN5": {
     "name": "ChainAction _1_.js",
@@ -105,8 +105,8 @@
     "description": "All of the greens have been tested and wont kill your run. i looked at many of the best community maps and took Landgreen's advice to make almost an open-world. I hope you enjoy!!",
     "size": 57596,
     "uploaded": 1795598375851,
-    "average": null,
-    "count": 0,
+    "average": 4,
+    "count": 1,
     "tier": null
   },
   "-P6abPDQaMJDi1daYNTE": {
@@ -158,6 +158,16 @@
     "average": 3.6,
     "count": 5,
     "tier": "C"
+  },
+  "-P7_ZDOPdKuQcBVBC3qy": {
+    "name": "FindHR.js",
+    "author": "CapnJAC",
+    "description": "Find HR to lodge your complaints about the unsafe factory. Let's hope they're friendly!",
+    "size": 17564,
+    "uploaded": 1795926582947,
+    "average": null,
+    "count": 0,
+    "tier": null
   },
   "-P6LIefaY4xfAjwixA1y": {
     "name": "Foddian.js",
@@ -325,8 +335,8 @@
     "description": "long level where you acend a tower",
     "size": 98873,
     "uploaded": 1795209745365,
-    "average": 6.33,
-    "count": 3,
+    "average": 6,
+    "count": 4,
     "tier": "S"
   },
   "-P6Y7XBVQTt1jbNZkaiJ": {
@@ -469,6 +479,16 @@
     "count": 8,
     "tier": "C"
   },
+  "-P7_ieNNBdFRiGuWJx-r": {
+    "name": "Stages _2_.js",
+    "author": "Fred_MapMaker",
+    "description": "A relatively large map with bosses and fun things to do",
+    "size": 61811,
+    "uploaded": 1795929319027,
+    "average": null,
+    "count": 0,
+    "tier": null
+  },
   "-P7Ej9Qc8iZAXGdvXGLI": {
     "name": "StillLife _2_.js",
     "author": "xenon",
@@ -535,9 +555,9 @@
     "description": "Updated version of my first upload. It's mostly the same, but it's more movement friendly and has a bit more background detail and secrets",
     "size": 52342,
     "uploaded": 1795528400344,
-    "average": 6,
-    "count": 3,
-    "tier": "S"
+    "average": 5.5,
+    "count": 4,
+    "tier": "A"
   },
   "-P7DsE8PLha0k9QwTA7y": {
     "name": "untitled.js",
@@ -585,8 +605,8 @@
     "description": "my worst level yet",
     "size": 22758,
     "uploaded": 1795388182943,
-    "average": 5.67,
-    "count": 3,
+    "average": 5.25,
+    "count": 4,
     "tier": "A"
   },
   "-P6WDWVqrK0GaFDpuWUJ": {
