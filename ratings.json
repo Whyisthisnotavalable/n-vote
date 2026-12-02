@@ -1,14 +1,14 @@
 {
   "ace": {
     "category": "community",
-    "average": 2.69,
-    "count": 16,
+    "average": 2.76,
+    "count": 17,
     "tier": "D"
   },
   "aerie": {
     "category": "playable",
-    "average": 5.95,
-    "count": 20,
+    "average": 5.86,
+    "count": 21,
     "tier": "A"
   },
   "archipelago": {
@@ -19,8 +19,8 @@
   },
   "arena": {
     "category": "community",
-    "average": 4.76,
-    "count": 17,
+    "average": 4.89,
+    "count": 18,
     "tier": "B"
   },
   "ballast": {
@@ -62,7 +62,7 @@
   "clock": {
     "category": "community",
     "average": 5.47,
-    "count": 17,
+    "count": 19,
     "tier": "A"
   },
   "coliseum": {
@@ -139,8 +139,8 @@
   },
   "final": {
     "category": "unique",
-    "average": 6.41,
-    "count": 22,
+    "average": 6.35,
+    "count": 23,
     "tier": "S"
   },
   "fire": {
@@ -211,8 +211,8 @@
   },
   "HVAC": {
     "category": "playable",
-    "average": 5.77,
-    "count": 13,
+    "average": 5.64,
+    "count": 14,
     "tier": "A"
   },
   "initial": {
@@ -265,8 +265,8 @@
   },
   "lock": {
     "category": "playable",
-    "average": 5.63,
-    "count": 16,
+    "average": 5.53,
+    "count": 17,
     "tier": "A"
   },
   "matterWave": {
@@ -541,8 +541,8 @@
   },
   "yingYang": {
     "category": "community",
-    "average": 1.7,
-    "count": 20,
+    "average": 1.67,
+    "count": 21,
     "tier": "F"
   },
   "zenith": {

@@ -429,6 +429,16 @@
     "count": 2,
     "tier": "S"
   },
+  "-P7oTkqF8NbB5KEfsJAa": {
+    "name": "SHIP.js",
+    "author": "SHIP MAP",
+    "description": null,
+    "size": 135501,
+    "uploaded": 1796176809481,
+    "average": null,
+    "count": 0,
+    "tier": null
+  },
   "-P6_OoP61AIdcfgKbP3K": {
     "name": "skillpuzzle _1_.js",
     "author": "Benanaman",
@@ -495,8 +505,8 @@
     "description": "A relatively large map with bosses and fun things to do",
     "size": 61811,
     "uploaded": 1795929319027,
-    "average": null,
-    "count": 0,
+    "average": 1,
+    "count": 1,
     "tier": null
   },
   "-P7Ej9Qc8iZAXGdvXGLI": {
@@ -578,6 +588,26 @@
     "average": 1,
     "count": 2,
     "tier": "F"
+  },
+  "-P7oObeRvF6GFx8LDuSo": {
+    "name": "untitled.js",
+    "author": "SHIP MAP",
+    "description": "this is a ship map",
+    "size": 135501,
+    "uploaded": 1796175461107,
+    "average": null,
+    "count": 0,
+    "tier": null
+  },
+  "-P7pNKdsESDCgRu7DDQq": {
+    "name": "untitled.js",
+    "author": "GEEG THE BEEG BABBBBY",
+    "description": "HELL AND BACK WILL COME FOR U ps whoever has the most health wins and if u beat it please upvote (genuinly took me over 5 hours to beat",
+    "size": 62552,
+    "uploaded": 1796191902942,
+    "average": 7,
+    "count": 1,
+    "tier": null
   },
   "-P7OzKT17fz0uyRVwkrK": {
     "name": "untitled2.js",
