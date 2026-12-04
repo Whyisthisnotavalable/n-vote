@@ -339,6 +339,16 @@
     "count": 6,
     "tier": "A"
   },
+  "-P81NvawE-yLgjkm_NwQ": {
+    "name": "map1 _1_.js",
+    "author": "sean",
+    "description": "my first map!",
+    "size": 35605,
+    "uploaded": 1796410161670,
+    "average": null,
+    "count": 0,
+    "tier": null
+  },
   "-P5brOz16fqPTyB_OEpf": {
     "name": "mars.js",
     "author": "kidsrule6",
@@ -409,6 +419,16 @@
     "count": 2,
     "tier": "D"
   },
+  "-P821coOVgsIJqOEWppP": {
+    "name": "quarters.js",
+    "author": "Kluh00",
+    "description": null,
+    "size": 54427,
+    "uploaded": 1796421094733,
+    "average": null,
+    "count": 0,
+    "tier": null
+  },
   "-P7eWPyFjrNFigNip-cv": {
     "name": "ramp.js",
     "author": "Gus",
@@ -469,15 +489,15 @@
     "count": 3,
     "tier": "B"
   },
-  "-P7oTkqF8NbB5KEfsJAa": {
-    "name": "SHIP.js",
-    "author": "SHIP MAP",
+  "-P81VyHH2_6odN80_UG9": {
+    "name": "SHIP _1_.js",
+    "author": "YOUR_DEMISE",
     "description": null,
-    "size": 135501,
-    "uploaded": 1796176809481,
-    "average": 3,
-    "count": 2,
-    "tier": "C"
+    "size": 135267,
+    "uploaded": 1796412270074,
+    "average": 7,
+    "count": 1,
+    "tier": null
   },
   "-P6_OoP61AIdcfgKbP3K": {
     "name": "skillpuzzle _1_.js",
@@ -625,9 +645,9 @@
     "description": "An updated version of my second map. It is supposed to be vanilla like reservoir or subway but a bit longer and more grueling. If you have any critiques please put them down below so I can improve my future maps.",
     "size": 62955,
     "uploaded": 1796318880052,
-    "average": 5,
+    "average": 6,
     "count": 2,
-    "tier": "A"
+    "tier": "S"
   },
   "-P5b7TMwHV-127m6C6G9": {
     "name": "undercity _6_.js",
@@ -661,7 +681,7 @@
   },
   "-P7oObeRvF6GFx8LDuSo": {
     "name": "untitled.js",
-    "author": "SHIP MAP",
+    "author": "YOUR_DEMISE",
     "description": "this is a ship map",
     "size": 135501,
     "uploaded": 1796175461107,
