@@ -115,8 +115,8 @@
     "description": "A spiral of puzzles that may challenge even the skilled.",
     "size": 142314,
     "uploaded": 1794870453263,
-    "average": 6.2,
-    "count": 5,
+    "average": 6.33,
+    "count": 6,
     "tier": "S"
   },
   "-P6CtG1CPGE05kR6Jazc": {
@@ -127,6 +127,16 @@
     "uploaded": 1794455704057,
     "average": 4,
     "count": 3,
+    "tier": "B"
+  },
+  "-P7zuDhsKEN63tJAk_jV": {
+    "name": "CornerBooster.js",
+    "author": "lil_uh_friggin_guy",
+    "description": "Uses some fun tricks, is quite technical",
+    "size": 6118,
+    "uploaded": 1796368559222,
+    "average": 4.5,
+    "count": 2,
     "tier": "B"
   },
   "-P6uqiyrGGzUQqpY4jre": {
@@ -148,6 +158,16 @@
     "average": 5.4,
     "count": 5,
     "tier": "A"
+  },
+  "-P802-9RCt9tjSSKkQtQ": {
+    "name": "everest _1_.js",
+    "author": "hi",
+    "description": "posting this for a friend (I did get his permission)",
+    "size": 41198,
+    "uploaded": 1796387635986,
+    "average": 6,
+    "count": 1,
+    "tier": null
   },
   "-P5yoCnChmmGeQPkeVrJ": {
     "name": "extrema.js",
@@ -445,8 +465,8 @@
     "description": "My first made map. Please inform me if there's any bugs that I might've missed",
     "size": 50770,
     "uploaded": 1796227573611,
-    "average": 4,
-    "count": 2,
+    "average": 4.33,
+    "count": 3,
     "tier": "B"
   },
   "-P7oTkqF8NbB5KEfsJAa": {
@@ -606,8 +626,8 @@
     "size": 62955,
     "uploaded": 1796318880052,
     "average": 5,
-    "count": 1,
-    "tier": null
+    "count": 2,
+    "tier": "A"
   },
   "-P5b7TMwHV-127m6C6G9": {
     "name": "undercity _6_.js",
@@ -695,8 +715,8 @@
     "description": "N-GON corporation underwater sea base captured (Ultrakill reference lol)",
     "size": 41902,
     "uploaded": 1794780043449,
-    "average": 5.6,
-    "count": 5,
+    "average": 5.67,
+    "count": 6,
     "tier": "A"
   }
 }
