@@ -51,6 +51,30 @@
   <p id="fileStatus" class="status" role="status"></p>
 </dialog>
 
+<dialog id="editDialog" aria-labelledby="editTitle">
+  <div class="dlg-head">
+    <h2 id="editTitle">Edit map</h2>
+    <button id="editClose" type="button" aria-label="Close">✕</button>
+  </div>
+  <p class="sub">Change the name, description, or code of your upload. The code is only stored, never run. Ratings and comments are kept.</p>
+  <div class="upload">
+    <label>Name
+      <input id="editName" type="text" maxlength="57" autocomplete="off">
+    </label>
+    <label>Description (optional)
+      <input id="editDesc" type="text" maxlength="300" autocomplete="off">
+    </label>
+    <label>Code
+      <textarea id="editText" class="code" rows="14" spellcheck="false" wrap="off"></textarea>
+    </label>
+    <label>Or replace the code with a file
+      <input id="editFile" type="file" accept=".js,text/javascript">
+    </label>
+    <button id="editSave" type="button" class="primary">Save changes</button>
+  </div>
+  <p id="editStatus" class="status" role="status"></p>
+</dialog>
+
 <dialog id="aliasDialog" aria-labelledby="aliasTitle">
   <div class="dlg-head">
     <h2 id="aliasTitle">Your nickname</h2>

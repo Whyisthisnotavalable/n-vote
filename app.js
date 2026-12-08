@@ -122,7 +122,8 @@ function card(id) {
 	const date = up && f.uploaded ? new Date(f.uploaded).toLocaleDateString() : "";
 	const sub = up ? `by ${esc(aliasOf(f.uid))} · ${fmtSize(f.size)}${date ? " · " + date : ""}` : esc(state.maps[id]);
 	const canDelete = up && state.user && (f.uid === state.user.uid || state.admin);
-	const actions = `<button type="button" data-cm="${id}" data-tip="${countTip(cmCounts[id]?.n)}">Comments</button>` + (f ? `<button type="button" data-dl="${id}" data-tip="File size: ${fmtSize(f.size)}" aria-label="Download, file size ${fmtSize(f.size)}">Download</button>` : "") + (canDelete ? `<button type="button" class="danger" data-del="${id}">Delete</button>` : "");
+	const canEdit = up && state.user && f.uid === state.user.uid;
+	const actions = `<button type="button" data-cm="${id}" data-tip="${countTip(cmCounts[id]?.n)}">Comments</button>` + (f ? `<button type="button" data-dl="${id}" data-tip="File size: ${fmtSize(f.size)}" aria-label="Download, file size ${fmtSize(f.size)}">Download</button>` : "") + (canEdit ? `<button type="button" data-edit="${id}">Edit</button>` : "") + (canDelete ? `<button type="button" class="danger" data-del="${id}">Delete</button>` : "");
 	return `<article class="card">
 	<header><div><h2>${title}</h2><span class="cat">${sub}</span></div>${tierHtml}</header>
 	${up && f.description ? `<p class="desc">${esc(f.description)}</p>` : ""}
@@ -311,6 +312,73 @@ async function deleteFile(id) {
 	}
 }
 
+const edit = {
+	id: null,
+	loaded: false
+};
+
+function setEditStatus(msg, isError = false) {
+	const el = $("editStatus");
+	el.textContent = msg;
+	el.classList.toggle("error", isError);
+}
+async function openEdit(id) {
+	const f = state.files[id];
+	if (!f || !state.user || f.uid !== state.user.uid) return;
+	edit.id = id;
+	edit.loaded = false;
+	$("editTitle").textContent = `Edit: ${titleOf(id)}`;
+	$("editName").value = titleOf(id);
+	$("editDesc").value = f.description || "";
+	$("editText").value = "";
+	$("editText").disabled = true;
+	$("editFile").value = "";
+	$("editSave").disabled = true;
+	setEditStatus("Loading file…");
+	$("editDialog").showModal();
+	try {
+		const snap = await get(ref(db, `fileData/${id}`));
+		if (edit.id !== id) return;
+		if (!snap.exists()) return setEditStatus("That file no longer exists.", true);
+		$("editText").value = snap.val().text;
+		$("editText").disabled = false;
+		$("editSave").disabled = false;
+		edit.loaded = true;
+		setEditStatus("");
+	}
+	catch (err) {
+		if (edit.id === id) setEditStatus(`Couldn’t load the file: ${err.message}`, true);
+	}
+}
+async function saveEdit() {
+	const id = edit.id;
+	const f = state.files[id];
+	if (!id || !edit.loaded || !f || !state.user || f.uid !== state.user.uid) return;
+	const text = $("editText").value;
+	if (!text.length) return setEditStatus("The file can’t be empty.", true);
+	if (!state.admin && text.length > maxCharacters) return setEditStatus(`File is too large (limit ${maxCharacters / 1000} KB).`, true);
+	const base = $("editName").value.trim().replace(/\.js$/i, "").replace(/[^A-Za-z0-9._ -]/g, "_").slice(0, 57);
+	if (!base) return setEditStatus("Give the map a name.", true);
+	const desc = $("editDesc").value.trim().slice(0, 300);
+	$("editSave").disabled = true;
+	try {
+		await update(ref(db), {
+			[`files/${id}/name`]: `${base}.js`,
+			[`files/${id}/size`]: text.length,
+			[`files/${id}/description`]: desc || null,
+			[`fileData/${id}/text`]: text
+		});
+		$("editDialog").close();
+		setStatus(`Saved changes to ${base}.js.`);
+	}
+	catch (err) {
+		setEditStatus(`Couldn’t save: ${err.message}`, true);
+	}
+	finally {
+		$("editSave").disabled = false;
+	}
+}
+
 const aliasOk = /^[A-Za-z0-9][A-Za-z0-9_ -]{0,22}[A-Za-z0-9]$/;
 
 function setAliasStatus(msg, isError = false) {
@@ -484,6 +552,8 @@ $("grid").addEventListener("click", (e) => {
 	if (b) return vote(b.dataset.map, Number(b.dataset.val));
 	const d = e.target.closest("button[data-dl]");
 	if (d) return downloadFile(d.dataset.dl);
+	const ed = e.target.closest("button[data-edit]");
+	if (ed) return openEdit(ed.dataset.edit);
 	const x = e.target.closest("button[data-del]");
 	if (x) return deleteFile(x.dataset.del);
 	const c = e.target.closest("button[data-cm]");
@@ -514,6 +584,19 @@ $("filesDialog").addEventListener("click", (e) => {
 	if (e.target === $("filesDialog")) $("filesDialog").close();
 });
 $("uploadBtn").addEventListener("click", uploadFile);
+$("editSave").addEventListener("click", saveEdit);
+$("editClose").addEventListener("click", () => $("editDialog").close());
+$("editDialog").addEventListener("close", () => {
+	edit.id = null;
+	edit.loaded = false;
+});
+$("editFile").addEventListener("change", async (e) => {
+	const f = e.target.files[0];
+	if (!f || !edit.loaded) return;
+	if (!/\.js$/i.test(f.name)) return setEditStatus("Only .js files are allowed.", true);
+	$("editText").value = await f.text();
+	setEditStatus(`Loaded ${f.name} into the editor. Press Save changes to apply it.`);
+});
 $("authBtn").addEventListener("click", async () => {
 	try {
 		if (state.user) await signOut(auth);
