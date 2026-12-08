@@ -123,7 +123,7 @@ function card(id) {
 	const sub = up ? `by ${esc(aliasOf(f.uid))} · ${fmtSize(f.size)}${date ? " · " + date : ""}` : esc(state.maps[id]);
 	const canDelete = up && state.user && (f.uid === state.user.uid || state.admin);
 	const canEdit = up && state.user && f.uid === state.user.uid;
-	const actions = `<button type="button" data-cm="${id}" data-tip="${countTip(cmCounts[id]?.n)}">Comments</button>` + (f ? `<button type="button" data-dl="${id}" data-tip="File size: ${fmtSize(f.size)}" aria-label="Download, file size ${fmtSize(f.size)}">Download</button>` : "") + (canEdit ? `<button type="button" data-edit="${id}">Edit</button>` : "") + (canDelete ? `<button type="button" class="danger" data-del="${id}">Delete</button>` : "");
+	const actions = `<button type="button" data-cm="${id}" data-tip="${countTip(cmCounts[id]?.n)}">Comments</button>` + (f ? `<button type="button" data-dl="${id}" data-tip="File size: ${fmtSize(f.size)}" aria-label="Download, file size ${fmtSize(f.size)}">Download</button>` : "") + (canEdit ? `<button class="icon-btn" type="button" data-edit="${id}"><img src="edit.svg"></img></button>` : "") + (canDelete ? `<button type="button" class="danger icon-btn" data-del="${id}"><img src="trash.svg"></img></button>` : "");
 	return `<article class="card">
 	<header><div><h2>${title}</h2><span class="cat">${sub}</span></div>${tierHtml}</header>
 	${up && f.description ? `<p class="desc">${esc(f.description)}</p>` : ""}
@@ -294,7 +294,7 @@ async function downloadFile(id) {
 	}
 }
 async function deleteFile(id) {
-	if (!confirm(`Delete ${titleOf(id)}?`)) return;
+	if (!confirm(`Delete ${titleOf(id)}? There is no undo button.`)) return;
 	const updates = {
 		[`files/${id}`]: null,
 		[`fileData/${id}`]: null
