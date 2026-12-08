@@ -1,8 +1,8 @@
 {
   "ace": {
     "category": "community",
-    "average": 2.76,
-    "count": 17,
+    "average": 2.72,
+    "count": 18,
     "tier": "D"
   },
   "aerie": {
@@ -133,14 +133,14 @@
   },
   "factory": {
     "category": "unique",
-    "average": 6.05,
-    "count": 22,
+    "average": 6,
+    "count": 23,
     "tier": "S"
   },
   "final": {
     "category": "unique",
-    "average": 6.38,
-    "count": 24,
+    "average": 6.36,
+    "count": 25,
     "tier": "S"
   },
   "fire": {
@@ -217,20 +217,20 @@
   },
   "initial": {
     "category": "unique",
-    "average": 6.14,
-    "count": 21,
+    "average": 6.09,
+    "count": 22,
     "tier": "S"
   },
   "interferometer": {
     "category": "unique",
-    "average": 3.45,
-    "count": 22,
+    "average": 3.43,
+    "count": 23,
     "tier": "C"
   },
   "intervals": {
     "category": "community",
-    "average": 2.67,
-    "count": 12,
+    "average": 2.54,
+    "count": 13,
     "tier": "D"
   },
   "islands": {
@@ -313,8 +313,8 @@
   },
   "reactor": {
     "category": "unique",
-    "average": 5.65,
-    "count": 20,
+    "average": 5.62,
+    "count": 21,
     "tier": "A"
   },
   "refinery": {
@@ -325,8 +325,8 @@
   },
   "reservoir": {
     "category": "unique",
-    "average": 4.16,
-    "count": 19,
+    "average": 4.1,
+    "count": 20,
     "tier": "B"
   },
   "rings": {
@@ -421,8 +421,8 @@
   },
   "subway": {
     "category": "unique",
-    "average": 5.38,
-    "count": 21,
+    "average": 5.41,
+    "count": 22,
     "tier": "A"
   },
   "superBall": {
