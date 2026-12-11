@@ -1,8 +1,8 @@
 {
   "ace": {
     "category": "community",
-    "average": 2.72,
-    "count": 18,
+    "average": 2.63,
+    "count": 19,
     "tier": "D"
   },
   "aerie": {
@@ -20,7 +20,7 @@
   "arena": {
     "category": "community",
     "average": 4.89,
-    "count": 18,
+    "count": 19,
     "tier": "B"
   },
   "ballast": {
@@ -133,14 +133,14 @@
   },
   "factory": {
     "category": "unique",
-    "average": 6,
-    "count": 23,
+    "average": 6.04,
+    "count": 24,
     "tier": "S"
   },
   "final": {
     "category": "unique",
-    "average": 6.36,
-    "count": 25,
+    "average": 6.38,
+    "count": 26,
     "tier": "S"
   },
   "fire": {
@@ -199,8 +199,8 @@
   },
   "hold": {
     "category": "training",
-    "average": 5.33,
-    "count": 6,
+    "average": 5.57,
+    "count": 7,
     "tier": "A"
   },
   "house": {
@@ -217,14 +217,14 @@
   },
   "initial": {
     "category": "unique",
-    "average": 6.09,
-    "count": 22,
+    "average": 6.13,
+    "count": 23,
     "tier": "S"
   },
   "interferometer": {
     "category": "unique",
-    "average": 3.43,
-    "count": 23,
+    "average": 3.33,
+    "count": 24,
     "tier": "C"
   },
   "intervals": {
@@ -277,8 +277,8 @@
   },
   "missile": {
     "category": "training",
-    "average": 6.33,
-    "count": 9,
+    "average": 6.4,
+    "count": 10,
     "tier": "S"
   },
   "nailGun": {
@@ -307,8 +307,8 @@
   },
   "perplex": {
     "category": "community",
-    "average": 6.42,
-    "count": 12,
+    "average": 6.46,
+    "count": 13,
     "tier": "S"
   },
   "reactor": {
@@ -337,8 +337,8 @@
   },
   "rooftops": {
     "category": "playable",
-    "average": 6.15,
-    "count": 13,
+    "average": 6.21,
+    "count": 14,
     "tier": "S"
   },
   "ruins": {
@@ -355,8 +355,8 @@
   },
   "satellite": {
     "category": "playable",
-    "average": 6.6,
-    "count": 15,
+    "average": 6.63,
+    "count": 16,
     "tier": "S"
   },
   "sewers": {
@@ -463,8 +463,8 @@
   },
   "throwAt": {
     "category": "training",
-    "average": 6.5,
-    "count": 8,
+    "average": 6.56,
+    "count": 9,
     "tier": "S"
   },
   "tlinat": {
@@ -511,8 +511,8 @@
   },
   "vats": {
     "category": "community",
-    "average": 6.08,
-    "count": 13,
+    "average": 6.14,
+    "count": 14,
     "tier": "S"
   },
   "vents": {
@@ -529,8 +529,8 @@
   },
   "walk": {
     "category": "training",
-    "average": 6.5,
-    "count": 8,
+    "average": 6.56,
+    "count": 9,
     "tier": "S"
   },
   "warehouse": {
@@ -541,8 +541,8 @@
   },
   "yingYang": {
     "category": "community",
-    "average": 1.64,
-    "count": 22,
+    "average": 1.61,
+    "count": 23,
     "tier": "F"
   },
   "zenith": {
