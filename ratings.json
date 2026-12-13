@@ -1,14 +1,14 @@
 {
   "ace": {
     "category": "community",
-    "average": 2.55,
-    "count": 20,
+    "average": 2.62,
+    "count": 21,
     "tier": "D"
   },
   "aerie": {
     "category": "playable",
-    "average": 5.86,
-    "count": 21,
+    "average": 5.91,
+    "count": 22,
     "tier": "A"
   },
   "archipelago": {
@@ -61,8 +61,8 @@
   },
   "clock": {
     "category": "community",
-    "average": 5.5,
-    "count": 20,
+    "average": 5.57,
+    "count": 21,
     "tier": "A"
   },
   "coliseum": {
@@ -103,14 +103,14 @@
   },
   "crouch": {
     "category": "training",
-    "average": 5.75,
-    "count": 8,
+    "average": 5.89,
+    "count": 9,
     "tier": "A"
   },
   "deflect": {
     "category": "training",
-    "average": 5.75,
-    "count": 8,
+    "average": 5.89,
+    "count": 9,
     "tier": "A"
   },
   "dojo": {
@@ -139,14 +139,14 @@
   },
   "final": {
     "category": "unique",
-    "average": 6.38,
-    "count": 26,
+    "average": 6.43,
+    "count": 28,
     "tier": "S"
   },
   "fire": {
     "category": "training",
-    "average": 6,
-    "count": 8,
+    "average": 6.11,
+    "count": 9,
     "tier": "S"
   },
   "flappyGon": {
@@ -187,9 +187,9 @@
   },
   "heal": {
     "category": "training",
-    "average": 4.86,
-    "count": 7,
-    "tier": "B"
+    "average": 5.13,
+    "count": 8,
+    "tier": "A"
   },
   "highrise": {
     "category": "playable",
@@ -199,8 +199,8 @@
   },
   "hold": {
     "category": "training",
-    "average": 5.57,
-    "count": 7,
+    "average": 5.75,
+    "count": 8,
     "tier": "A"
   },
   "house": {
@@ -241,8 +241,8 @@
   },
   "jump": {
     "category": "training",
-    "average": 5.38,
-    "count": 8,
+    "average": 5.56,
+    "count": 9,
     "tier": "A"
   },
   "labs": {
@@ -271,20 +271,20 @@
   },
   "matterWave": {
     "category": "training",
-    "average": 5.88,
-    "count": 8,
-    "tier": "A"
+    "average": 6,
+    "count": 9,
+    "tier": "S"
   },
   "missile": {
     "category": "training",
-    "average": 6.4,
-    "count": 10,
+    "average": 6.45,
+    "count": 11,
     "tier": "S"
   },
   "nailGun": {
     "category": "training",
-    "average": 5.11,
-    "count": 9,
+    "average": 5.3,
+    "count": 10,
     "tier": "A"
   },
   "ngon": {
@@ -331,8 +331,8 @@
   },
   "rings": {
     "category": "community",
-    "average": 2.93,
-    "count": 15,
+    "average": 2.81,
+    "count": 16,
     "tier": "D"
   },
   "rooftops": {
@@ -373,9 +373,9 @@
   },
   "shotGun": {
     "category": "training",
-    "average": 5.89,
-    "count": 9,
-    "tier": "A"
+    "average": 6,
+    "count": 10,
+    "tier": "S"
   },
   "skyscrapers": {
     "category": "playable",
@@ -391,8 +391,8 @@
   },
   "stack": {
     "category": "training",
-    "average": 3.11,
-    "count": 9,
+    "average": 3.5,
+    "count": 10,
     "tier": "C"
   },
   "staircase": {
@@ -427,8 +427,8 @@
   },
   "superBall": {
     "category": "training",
-    "average": 5.63,
-    "count": 8,
+    "average": 5.78,
+    "count": 9,
     "tier": "A"
   },
   "superstructure": {
@@ -457,14 +457,14 @@
   },
   "throw": {
     "category": "training",
-    "average": 6.29,
-    "count": 7,
+    "average": 6.38,
+    "count": 8,
     "tier": "S"
   },
   "throwAt": {
     "category": "training",
-    "average": 6.56,
-    "count": 9,
+    "average": 6.6,
+    "count": 10,
     "tier": "S"
   },
   "tlinat": {
@@ -529,8 +529,8 @@
   },
   "walk": {
     "category": "training",
-    "average": 6.56,
-    "count": 9,
+    "average": 6.6,
+    "count": 10,
     "tier": "S"
   },
   "warehouse": {
