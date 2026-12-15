@@ -37,7 +37,7 @@
   },
   "biohazard": {
     "category": "community",
-    "average": 3.94,
+    "average": 3.88,
     "count": 16,
     "tier": "C"
   },
@@ -439,7 +439,7 @@
   },
   "temple": {
     "category": "community",
-    "average": 4.07,
+    "average": 4.13,
     "count": 15,
     "tier": "B"
   },
